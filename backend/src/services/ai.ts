@@ -265,7 +265,7 @@ function getModelParts(response: unknown): Array<Record<string, unknown>> | null
 }
 
 function modelCandidates(): string[] {
-  const extras = ['gemini-3.8-flash', 'gemini-3.5-flash', 'gemini-flash-latest']
+  const extras = ['gemini-3.6-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite']
   return [env.aiModel, ...extras.filter((model) => model !== env.aiModel)]
 }
 
